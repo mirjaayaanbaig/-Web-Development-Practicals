@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Simple Calculator</h1>
+    <label for="a">First number</label>
+    <input type="number" id="a" step="any">
+    <label for="b">Second number</label>
+    <input type="number" id="b" step="any">
+    <div class="ops">
+      <button data-op="add">Add</button>
+      <button data-op="subtract">Subtract</button>
+      <button data-op="multiply">Multiply</button>
+      <button data-op="divide">Divide</button>
+    </div>
+    <p id="result" aria-live="polite">Result will appear here.</p>
+    <small>Made by Ayaan Baig Mirja</small>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

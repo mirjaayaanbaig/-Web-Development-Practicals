@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Registration Form</title>
+  
+</head>
+<body>
+  <h1>Student Registration Form</h1>
+  <p>Rungta International Skills University</p>
+  <form action="#" method="post">
+    <p><label for="name">Full name</label><br>
+    <input type="text" id="name" name="name" placeholder="Your full name" required></p>
+    <p><label for="email">Email address</label><br>
+    <input type="email" id="email" name="email" placeholder="name@example.com" required></p>
+    <p><label for="phone">Phone number</label><br>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" title="Enter a 10-digit number" placeholder="10-digit mobile number" required></p>
+    <p><label for="dob">Date of birth</label><br>
+    <input type="date" id="dob" name="dob"  required></p>
+    <fieldset>
+      <legend>Gender</legend>
+      <label><input type="radio" name="gender" value="male" required> Male</label>
+      <label><input type="radio" name="gender" value="female"> Female</label>
+      <label><input type="radio" name="gender" value="other"> Other</label>
+    </fieldset>
+    <p><label for="course">Course</label><br>
+    <select id="course" name="course" required>
+      <option value="">Select a course</option><option>B.Tech CSE (AI &amp; ML)</option><option>B.Tech CSE</option><option>B.Tech Data Science</option><option>BCA</option>
+    </select></p>
+    <p><button type="submit">Submit</button></p>
+  </form>
+  <h2>Registered students</h2>
+  <table border="1" cellpadding="8" cellspacing="0">
+    <tr><th>Name</th><th>Roll number</th><th>Course</th></tr>
+    <tr><td>Ayaan Baig Mirja</td><td>CSE-AIML-001</td><td>B.Tech CSE (AI &amp; ML)</td></tr>
+    <tr><td>Priya Sharma</td><td>CSE-AIML-002</td><td>B.Tech CSE (AI &amp; ML)</td></tr>
+    <tr><td>Rahul Verma</td><td>CSE-003</td><td>B.Tech CSE</td></tr>
+  </table>
+</body>
+</html>
